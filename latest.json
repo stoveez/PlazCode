@@ -1,39 +1,29 @@
 {
-  "version": "1.25.1",
-  "desktop_version": "1.25.1",
-  "url": "https://raw.githubusercontent.com/stoveez/PlazCode/main/PlazCode-1.25.1.zip",
-  "sha256": "2ee7ee0de0fb93394d1e882ac51ccfafd5c867a7641799aba7f5df25248cd4a7",
+  "version": "1.25.2",
+  "desktop_version": "1.25.2",
+  "url": "https://raw.githubusercontent.com/stoveez/PlazCode/main/PlazCode-1.25.2.zip",
+  "sha256": "1d44bfce5e9acbf488233bb1f60adbd49ec7f3fa69705a739f9718d29fbe4b06",
   "release_notes": [
     {
-      "version": "1.25.1",
-      "title": "Password reset requests and sign-in fixes",
-      "summary": "An owner update: people who forget their password can ask for a reset, and owners can approve it.",
-      "added": [
-        "**Password reset requests:** a Forgot your password? link on the sign-in screen sends a request to the owners. Once approved, PlazCode asks for a new password on that computer."
-      ],
+      "version": "1.25.2",
+      "title": "Old profiles move over when you sign in",
+      "summary": "An owner update: profiles made before the account service moved are brought over the first time you sign in.",
+      "added": [],
       "improved": [],
       "fixed": [
-        "Creating a profile or signing in no longer fails with \"Sign-in is busy\" when several people sign in at once.",
-        "Direct Chat tools no longer fail with \"Task checkpoint not found\"."
+        "**Old profiles work again:** if your profile was made before November 24 and PlazCode said it could not find it, sign in with the same username and password. PlazCode now moves it over to the new account service, with your settings and skills."
       ],
       "notes": [
         "Update the PlazCode app and the extension together (the app's updater does this).",
         "Windows is unsigned and Mac is not notarized, as before; your computer may ask you to confirm opening it."
       ],
       "github": {
-        "summary": "***An owner update: password reset requests, and fixes for sign-in and Direct Chat tools.***",
+        "summary": "***An owner update: old profiles are brought over to the new account service when you sign in.***",
         "sections": [
-          {
-            "title": "✨ What's new",
-            "items": [
-              "**Password reset requests:** a Forgot your password? link on the sign-in screen sends a request to the owners. Once approved, PlazCode asks for a new password on that computer."
-            ]
-          },
           {
             "title": "🛠️ What's fixed",
             "items": [
-              "Creating a profile or signing in no longer fails with \"Sign-in is busy\" when several people sign in at once.",
-              "Direct Chat tools no longer fail with \"Task checkpoint not found\"."
+              "**Old profiles work again:** if your profile was made before November 24 and PlazCode said it could not find it, sign in with the same username and password. PlazCode now moves it over to the new account service, with your settings and skills."
             ]
           },
           {
@@ -260,12 +250,12 @@
   ],
   "platforms": {
     "macos": {
-      "url": "https://raw.githubusercontent.com/stoveez/PlazCode/main/PlazCode-macOS-1.25.1.zip",
-      "sha256": "41aeb3071ff87d66808d3fdf770415282a9840ac941d6ce194ba56ceace2b13c"
+      "url": "https://raw.githubusercontent.com/stoveez/PlazCode/main/PlazCode-macOS-1.25.2.zip",
+      "sha256": "a5894dc224b951d543a2eb042bc58286929d46b5d1508663ba98623137380c77"
     }
   },
   "security": {
-    "payload": "{\"schema\":1,\"kind\":\"update\",\"channel\":\"release\",\"version\":\"1.25.1\",\"platform\":\"windows\",\"sha256\":\"2ee7ee0de0fb93394d1e882ac51ccfafd5c867a7641799aba7f5df25248cd4a7\"}",
-    "signature": "315e36fcc402a9493cd8a907bd7526e037c5b6f6c456ed1cc3e59edbd62ea7ae0818056e0621770ed75ef7ffea440203662c87b7f28c6b604b8e7941b52cf401"
+    "payload": "{\"schema\":1,\"kind\":\"update\",\"channel\":\"release\",\"version\":\"1.25.2\",\"platform\":\"windows\",\"sha256\":\"1d44bfce5e9acbf488233bb1f60adbd49ec7f3fa69705a739f9718d29fbe4b06\"}",
+    "signature": "8d8cc8a970a711b2bfb999add39c26d46261f85e49a2abc4baf5b01ab9ca266b2932fd9634729f67282bd15ce67336cfbc481e0ff1f270531365cd3627b5d006"
   }
 }

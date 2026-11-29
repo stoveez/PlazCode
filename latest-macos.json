@@ -1,39 +1,29 @@
 {
-  "version": "1.25.1",
-  "desktop_version": "1.25.1",
-  "url": "https://raw.githubusercontent.com/stoveez/PlazCode/main/PlazCode-macOS-1.25.1.zip",
-  "sha256": "41aeb3071ff87d66808d3fdf770415282a9840ac941d6ce194ba56ceace2b13c",
+  "version": "1.25.2",
+  "desktop_version": "1.25.2",
+  "url": "https://raw.githubusercontent.com/stoveez/PlazCode/main/PlazCode-macOS-1.25.2.zip",
+  "sha256": "a5894dc224b951d543a2eb042bc58286929d46b5d1508663ba98623137380c77",
   "release_notes": [
     {
-      "version": "1.25.1",
-      "title": "Password reset requests and sign-in fixes",
-      "summary": "An owner update: people who forget their password can ask for a reset, and owners can approve it.",
-      "added": [
-        "**Password reset requests:** a Forgot your password? link on the sign-in screen sends a request to the owners. Once approved, PlazCode asks for a new password on that computer."
-      ],
+      "version": "1.25.2",
+      "title": "Old profiles move over when you sign in",
+      "summary": "An owner update: profiles made before the account service moved are brought over the first time you sign in.",
+      "added": [],
       "improved": [],
       "fixed": [
-        "Creating a profile or signing in no longer fails with \"Sign-in is busy\" when several people sign in at once.",
-        "Direct Chat tools no longer fail with \"Task checkpoint not found\"."
+        "**Old profiles work again:** if your profile was made before November 24 and PlazCode said it could not find it, sign in with the same username and password. PlazCode now moves it over to the new account service, with your settings and skills."
       ],
       "notes": [
         "Update the PlazCode app and the extension together (the app's updater does this).",
         "Windows is unsigned and Mac is not notarized, as before; your computer may ask you to confirm opening it."
       ],
       "github": {
-        "summary": "***An owner update: password reset requests, and fixes for sign-in and Direct Chat tools.***",
+        "summary": "***An owner update: old profiles are brought over to the new account service when you sign in.***",
         "sections": [
-          {
-            "title": "✨ What's new",
-            "items": [
-              "**Password reset requests:** a Forgot your password? link on the sign-in screen sends a request to the owners. Once approved, PlazCode asks for a new password on that computer."
-            ]
-          },
           {
             "title": "🛠️ What's fixed",
             "items": [
-              "Creating a profile or signing in no longer fails with \"Sign-in is busy\" when several people sign in at once.",
-              "Direct Chat tools no longer fail with \"Task checkpoint not found\"."
+              "**Old profiles work again:** if your profile was made before November 24 and PlazCode said it could not find it, sign in with the same username and password. PlazCode now moves it over to the new account service, with your settings and skills."
             ]
           },
           {
@@ -259,7 +249,7 @@
     }
   ],
   "security": {
-    "payload": "{\"schema\":1,\"kind\":\"update\",\"channel\":\"release\",\"version\":\"1.25.1\",\"platform\":\"macos\",\"sha256\":\"41aeb3071ff87d66808d3fdf770415282a9840ac941d6ce194ba56ceace2b13c\"}",
-    "signature": "0ab5dafda0c217899fa4bbdfc10a8cf244a5481012fdf249da8c205ae9f69c355ad889ac593d0f84370fe9822b5b8057b0b43ab80923dfa594690e9062b9ec08"
+    "payload": "{\"schema\":1,\"kind\":\"update\",\"channel\":\"release\",\"version\":\"1.25.2\",\"platform\":\"macos\",\"sha256\":\"a5894dc224b951d543a2eb042bc58286929d46b5d1508663ba98623137380c77\"}",
+    "signature": "2d5446de8c4bd64475e3b2315917ea4af42b5b375eaeb76c4b64380d3e6c7db2b5a758301b6799dd117d9ce57c1279a32a752eb89de9b9a5991263b694138900"
   }
 }
