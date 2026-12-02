@@ -1,36 +1,52 @@
 {
-  "version": "1.25.2",
-  "desktop_version": "1.25.2",
-  "url": "https://raw.githubusercontent.com/stoveez/PlazCode/main/PlazCode-Linux-1.25.2.tar.gz",
-  "sha256": "0f53183cf4569ff60808ebf01875ce5c70ff0e75b1c2ede84db52dca3ee66703",
+  "version": "1.25.3",
+  "desktop_version": "1.25.3",
+  "url": "https://raw.githubusercontent.com/stoveez/PlazCode/main/PlazCode-Linux-1.25.3.tar.gz",
+  "sha256": "dc34856ad8104a0cf6a6c8899882a0893b0edcf7ed02a2accfbc09a27e4f495c",
   "release_notes": [
     {
-      "version": "1.25.2",
-      "title": "Old profiles move over when you sign in",
-      "summary": "An owner update: profiles made before the account service moved are brought over the first time you sign in.",
-      "added": [],
+      "version": "1.25.3",
+      "title": "Local profiles and safer upgrades",
+      "summary": "PlazCode now opens straight into a local profile, with your existing work saved on this computer.",
+      "added": [
+        "**Local profiles:** open PlazCode without signing in. Create or switch profiles from Home → Profile.",
+        "**Upgrade on the same device:** existing profiles, including Guest, keep their settings, skills, memory, history, and pictures. Cloud-only data is outside the migration."
+      ],
       "improved": [],
       "fixed": [
-        "**Old profiles work again:** if your profile was made before November 24 and PlazCode said it could not find it, sign in with the same username and password. PlazCode now moves it over to the new account service, with your settings and skills."
+        "An interrupted browser profile switch can now resume without erasing the previous profile’s saved settings.",
+        "Opening Guest first keeps earlier browser settings available for the original profile.",
+        "A failed background update check no longer covers the workspace at startup.",
+        "The Linux updater now recognizes when PlazCode has already closed, so it can continue installing."
       ],
       "notes": [
-        "Update the PlazCode app and the extension together (the app's updater does this).",
-        "Windows is unsigned and Mac is not notarized, as before; your computer may ask you to confirm opening it."
+        "Tested the Linux upgrade, profile switching and restart with saved data from an older version.",
+        "Windows is unsigned and Mac is not notarized. Your computer may ask you to confirm opening the app."
       ],
       "github": {
-        "summary": "***An owner update: old profiles are brought over to the new account service when you sign in.***",
+        "summary": "***PlazCode now opens straight into a local profile, with your existing work saved on this computer.***",
         "sections": [
           {
-            "title": "🛠️ What's fixed",
+            "title": "✨ What's new",
             "items": [
-              "**Old profiles work again:** if your profile was made before November 24 and PlazCode said it could not find it, sign in with the same username and password. PlazCode now moves it over to the new account service, with your settings and skills."
+              "**Local profiles:** open PlazCode without signing in. Create or switch profiles from Home → Profile.",
+              "**Upgrade on the same device:** existing profiles, including Guest, keep their settings, skills, memory, history, and pictures. Cloud-only data is outside the migration."
             ]
           },
           {
-            "title": "🧪 Notes",
+            "title": "🛠️ What's fixed",
             "items": [
-              "Update the PlazCode app and the extension together (the app's updater does this).",
-              "Windows is unsigned and Mac is not notarized, as before; your computer may ask you to confirm opening it."
+              "An interrupted browser profile switch can now resume without erasing the previous profile’s saved settings.",
+              "Opening Guest first keeps earlier browser settings available for the original profile.",
+              "A failed background update check no longer covers the workspace at startup.",
+              "The Linux updater now recognizes when PlazCode has already closed, so it can continue installing."
+            ]
+          },
+          {
+            "title": "🧪 What was checked",
+            "items": [
+              "Tested the Linux upgrade, profile switching and restart with saved data from an older version.",
+              "Windows is unsigned and Mac is not notarized. Your computer may ask you to confirm opening the app."
             ]
           }
         ]
@@ -249,7 +265,7 @@
     }
   ],
   "security": {
-    "payload": "{\"schema\":1,\"kind\":\"update\",\"channel\":\"release\",\"version\":\"1.25.2\",\"platform\":\"linux\",\"sha256\":\"0f53183cf4569ff60808ebf01875ce5c70ff0e75b1c2ede84db52dca3ee66703\"}",
-    "signature": "6a90a7a20050ffc423d2ef231b241b19c12e1a52e352cf35f8f0062b6dc468de76847bc38d85ed4dd17dd20ddd6d144a5f6ea1f7b29a801fea099d81df2ad403"
+    "payload": "{\"schema\":1,\"kind\":\"update\",\"channel\":\"release\",\"version\":\"1.25.3\",\"platform\":\"linux\",\"sha256\":\"dc34856ad8104a0cf6a6c8899882a0893b0edcf7ed02a2accfbc09a27e4f495c\"}",
+    "signature": "daf006901f4330af339004c732a72b3d41c7df450129443c991c83c4884714452827b27a27a30886c4e07942c7df858bedbcc206af286f51c5ceec9f5a0d930b"
   }
 }

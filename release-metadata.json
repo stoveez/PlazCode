@@ -1,26 +1,26 @@
 [
   {
-    "file": "PlazCode-1.25.2.zip",
+    "file": "PlazCode-1.25.3.zip",
     "platform": "windows",
-    "bytes": 46053398,
-    "sha256": "1d44bfce5e9acbf488233bb1f60adbd49ec7f3fa69705a739f9718d29fbe4b06"
+    "bytes": 45959258,
+    "sha256": "2d5f179c4309d204ada5ec3eb36ac1270fdaa31172586e793c2b111b1b0216c1"
   },
   {
-    "file": "PlazCode-macOS-1.25.2.zip",
+    "file": "PlazCode-macOS-1.25.3.zip",
     "platform": "macos",
-    "bytes": 49764051,
-    "sha256": "a5894dc224b951d543a2eb042bc58286929d46b5d1508663ba98623137380c77"
+    "bytes": 49567788,
+    "sha256": "8725637a3449dace1024a2bc6a83bad61f24439e485fa66906f8add224416472"
   },
   {
-    "file": "PlazCode-Linux-1.25.2.tar.gz",
+    "file": "PlazCode-Linux-1.25.3.tar.gz",
     "platform": "linux",
-    "bytes": 44210385,
-    "sha256": "0f53183cf4569ff60808ebf01875ce5c70ff0e75b1c2ede84db52dca3ee66703"
+    "bytes": 44128610,
+    "sha256": "dc34856ad8104a0cf6a6c8899882a0893b0edcf7ed02a2accfbc09a27e4f495c"
   },
   {
-    "file": "PlazCode-Firefox-1.25.2.zip",
+    "file": "PlazCode-Firefox-1.25.3.zip",
     "platform": "firefox",
-    "bytes": 4327065,
-    "sha256": "3a771ee934cce31a979bdad325478110c33f03cf0a3b971fd4ace39b6369edf4"
+    "bytes": 4326989,
+    "sha256": "2268335ebfcb28d464f7b1b3a1a5167178b25ae8751e03ebb56a1512d339fdde"
   }
 ]
